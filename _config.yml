@@ -227,7 +227,8 @@ collections:
     permalink: /:collection/:path/
 
 
-# These settings control how pages and collections are included in the sitedefaults:
+# These settings control how pages and collections are included in the site
+defaults:
   # _posts
   - scope:
       path: ""
@@ -305,7 +306,8 @@ plugins:
   - jekyll-redirect-from
   - jemoji
 
-# Mimic GitHub Pages with --safewhitelist:
+# Mimic GitHub Pages with --safe
+whitelist:
   - jekyll-feed
   - jekyll-gist
   - jekyll-paginate
